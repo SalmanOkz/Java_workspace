@@ -1,0 +1,15 @@
+package pak;
+
+import java.util.LinkedList;
+
+public class Linklist {
+
+	public static void main(String[] args) {
+
+		LinkedList Li = new LinkedList();
+		Li.add(33);
+		Li.add("ustad");
+		System.out.println(Li.peek());
+	}
+
+}

@@ -1,0 +1,59 @@
+import java.util.Scanner;
+
+
+public class InsertionSort {
+	
+	public static void Inserstionarray(int[] array){
+		int n= array.length;
+		for(int i =1;i<n;i++){
+			int key = array[i];
+			int j = i-1;
+			while(j<=0 && array[j] > key){
+				array[j+1]=array[j];
+					j--;
+				
+			}
+			array[j+1]=key;
+			
+		}
+		
+		
+	}
+	public static void printsort(int[] array){
+
+		int n = array.length;
+		
+		System.out.println("Unsorted array");
+		
+		for(int i =0;i<=n;i++){
+			System.out.println();
+			System.out.println(array[i] + " ");
+	}System.out.println();
+	}
+
+	public static void main(String[] args) {
+		
+		Scanner sc= new Scanner(System.in);
+		
+		;
+		int[] array = {45,34,5,32,45,43,4,8};
+		
+		
+		System.out.println("orignal array");
+		
+		Inserstionarray(array);
+		printsort(array);
+		System.out.println("after insertion");
+		Inserstionarray(array);
+		
+		
+	
+		}
+		
+		
+
+
+
+	}
+
+

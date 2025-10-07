@@ -1,0 +1,43 @@
+
+package onceagain;
+import java.util.Scanner;
+public class Start {
+
+	public static void main(String[] args) {
+		
+		
+		 
+		
+		
+		Scanner scanner = new Scanner(System.in);
+		System.out.println("Please Enter your First Name:");
+		String userFirstName = scanner.nextLine();
+		System.out.println("UseFirstrname  is: " + userFirstName);
+		
+		Scanner scanner2 = new Scanner(System.in);
+		System.out.println("Please Enter your Second Name:");
+		String userLastName = scanner.nextLine();
+		System.out.println("UseLastrname  is: " + userLastName);
+		
+		Scanner scanner3 = new Scanner(System.in);
+		System.out.println("Please Enter your Contect Number:");
+		String contect = scanner.nextLine();
+	    System.out.println("UserContectis  is: " + contect);
+		
+		
+	    Scanner scanner4 = new Scanner(System.in);
+		System.out.println("Please Enter your CNIC:");
+		String CNIC = scanner.nextLine();
+	    System.out.println("UserCNIC  is: " + CNIC);
+	    
+	    Scanner scanner5 = new Scanner(System.in);
+		System.out.println("Please Enter your CNIC:");
+		String Adress = scanner.nextLine();
+	    System.out.println("UserAddress  is: " + Address);
+	    
+		
+		
+
+	}
+
+}

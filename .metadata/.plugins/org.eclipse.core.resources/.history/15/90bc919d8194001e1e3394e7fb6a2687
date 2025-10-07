@@ -1,0 +1,14 @@
+package pak;
+
+import java.util.LinkedList;
+
+public class Linklist {
+
+	public static void main(String[] args) {
+
+		LinkedList Li = new LinkedList();
+		
+		System.out.println(Li.peek());
+	}
+
+}

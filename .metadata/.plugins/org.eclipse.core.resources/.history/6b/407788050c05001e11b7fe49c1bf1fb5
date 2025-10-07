@@ -1,0 +1,50 @@
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.control.Button;
+import javafx.scene.control.Label;
+import javafx.scene.control.PasswordField;
+import javafx.scene.control.TextField;
+import javafx.scene.layout.HBox;
+import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
+
+
+
+
+public class MyApp extends Application{
+	
+		public static void main(String[]args){
+			launch(args);
+		
+	}
+		Stage stage;
+		Scene scene;
+
+	public void start(Stage primaryStage) throws Exception {
+		
+		stage = primaryStage;
+		
+		Label lblusername = new Label ("username");
+		TextField txtuser = new TextField();
+		
+		Label lblpas = new Label("Password");
+		PasswordField txtpass = new PasswordField ();
+		
+		Button btnlogin = new Button ("Login");
+		Button btnregister =new Button("Register");
+		
+	HBox ha = new HBox (20, lblusername, txtuser);
+	HBox hb = new HBox (20, lblpas, txtpass);
+	HBox hc = new HboX (20, btnlogin ,btnregister);
+	
+	VBox v = new VBox (20,ha , hb ,hc);
+	
+	scene = new Scene(v);
+	stage.setScene(scene);
+	
+	stage.show();
+	}
+	
+	
+
+}

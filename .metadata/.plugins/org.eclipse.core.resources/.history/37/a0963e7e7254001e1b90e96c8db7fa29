@@ -1,0 +1,63 @@
+
+package onceagain;
+import java.util.Scanner;
+public class Start {
+
+	public static void main(String[] args) {
+		
+		
+		
+		
+		
+		
+		int C,D,M;
+		
+		Scanner scanner = new Scanner(System.in);
+		
+		System.out.println("Enter a:  ");
+		int a1 = scanner.nextInt();
+		
+		System.out.println("Enter b:  ");
+		int b1 = scanner.nextInt();
+		
+		C = b1 + a1;
+		M = b1 * a1;
+		D = b1 / a1;
+		System.out.println(+ C);
+		
+		/*Scanner scanner = new Scanner(System.in);
+		System.out.println("Please Enter your First Name:");
+		String userFirstName = scanner.nextLine();
+		
+		
+		Scanner scanner2 = new Scanner(System.in);
+		System.out.println("Please Enter your Second Name:");
+		String userLastName = scanner.nextLine();
+		
+		
+		Scanner scanner3 = new Scanner(System.in);
+		System.out.println("Please Enter your Contect Number:");
+		String contect = scanner.nextLine();
+		
+	    Scanner scanner4 = new Scanner(System.in);
+		System.out.println("Please Enter your CNIC:");
+		String CNIC = scanner.nextLine();
+
+	    
+	    Scanner scanner5 = new Scanner(System.in);
+		System.out.println("Please Enter your CNIC:");
+		String Address = scanner.nextLine();
+		
+		
+		System.out.println("UseFirstrname  is:       " + userFirstName);
+		System.out.println("UseLastrname  is:        " + userLastName);
+	    System.out.println("UserContectis  is:       " + contect);
+	    System.out.println("UserCNIC  is:            " + CNIC);
+	    System.out.println("UserAddress  is:         " + Address);*/
+	    
+		
+		
+
+	}
+
+}

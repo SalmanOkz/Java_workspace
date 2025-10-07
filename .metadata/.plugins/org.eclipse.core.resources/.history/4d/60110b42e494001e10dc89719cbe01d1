@@ -1,0 +1,14 @@
+import java.util.Hashtable;
+
+
+public class HashTable {
+
+	public static void main(String[] args) {
+		Hashtable<String,Integer> hs = new Hashtable<>(30);
+		
+		hs.getOrDefault("Usad", 40);
+		System.out.println("Pta nh ya kya hai"+ hs);
+
+	}
+
+}

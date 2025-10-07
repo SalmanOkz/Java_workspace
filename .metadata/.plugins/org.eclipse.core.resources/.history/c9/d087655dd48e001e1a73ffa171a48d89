@@ -1,0 +1,15 @@
+import java.util.*;
+public class List {
+
+	public static void main(String[] args) {
+		LinkedList<String> str = new LinkedList<String>();
+		str.addFirst("Afridi");
+		str.addFirst("Shahid");
+		str.addFirst("hu");
+		str.addFirst("mai");
+		System.out.println(str);
+	
+
+	}
+
+}

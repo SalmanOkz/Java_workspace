@@ -1,0 +1,18 @@
+package pak;
+
+import java.util.LinkedList;
+
+public class Linklist {
+
+	public static void main(String[] args) {
+
+		LinkedList<String> Li = new LinkedList();
+		Li.add("33");
+		Li.add("ustad");
+		Li.pop();
+		Li.add("poyo oil");
+		System.out.println(Li.peek());
+		System.out.println(Li.pop());
+	}
+
+}

@@ -1,0 +1,126 @@
+package onceagain;
+
+import java.util.Scanner;
+import java.lang.Math;
+
+public class Start {
+    static int test;
+	static String name;
+	
+	public Start(String name, int test){
+		this.name = name;
+		this.test = test;
+		
+	}
+	public static void main(String[] args) {
+		
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter your name");
+		name = sc.toString();
+		
+		
+		System.out.println("Enter you English test marks:  ");
+		test = sc.nextInt();
+		
+		
+		
+		if (test <= 30){
+			System.out.println("better luck next time:");
+		}else{
+			System.out.println("Conratulation:"+ name +"You have cleared the exam");
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		/*double Equation,x;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the value of x:   ");
+		
+		x = sc.nextDouble();
+		
+		Equation = 4*x*x*x*x + 3*Math.sin(230*x)+4*Math.cos(220*x);
+		
+		System.out.println(+ Equation);
+		
+		
+		Equation = -(b) (+&&- )
+				System.out.println();*/
+		
+		
+		
+		
+		
+		
+
+		/*int C, M;
+		float D,x;
+
+		Scanner scanner = new Scanner(System.in);
+
+		System.out.println("Enter a:  ");
+		int a1 = scanner.nextInt();
+
+		System.out.println("Enter b:  ");
+		int b1 = scanner.nextInt();
+
+		C = b1 + a1;
+		M = b1 * a1;
+		D = b1 / a1;
+		x = -(b1*b1) - 4*a1*C;
+		System.out.println(+C);
+		System.out.println(+M);
+		System.out.println(+D);
+
+		System.out.println(+x);
+		*/
+
+		/*
+		 * Scanner scanner = new Scanner(System.in);
+		 * System.out.println("Please Enter your First Name:"); String
+		 * userFirstName = scanner.nextLine();
+		 * 
+		 * 
+		 * Scanner scanner2 = new Scanner(System.in);
+		 * System.out.println("Please Enter your Second Name:"); String
+		 * userLastName = scanner.nextLine();
+		 * 
+		 * 
+		 * Scanner scanner3 = new Scanner(System.in);
+		 * System.out.println("Please Enter your Contect Number:"); String
+		 * contect = scanner.nextLine();
+		 * 
+		 * Scanner scanner4 = new Scanner(System.in);
+		 * System.out.println("Please Enter your CNIC:"); String CNIC =
+		 * scanner.nextLine();
+		 * 
+		 * 
+		 * Scanner scanner5 = new Scanner(System.in);
+		 * System.out.println("Please Enter your CNIC:"); String Address =
+		 * scanner.nextLine();
+		 * 
+		 * 
+		 * System.out.println("UseFirstrname  is:       " + userFirstName);
+		 * System.out.println("UseLastrname  is:        " + userLastName);
+		 * System.out.println("UserContectis  is:       " + contect);
+		 * System.out.println("UserCNIC  is:            " + CNIC);
+		 * System.out.println("UserAddress  is:         " + Address);
+		 */
+
+	}
+
+}

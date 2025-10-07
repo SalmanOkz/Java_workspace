@@ -1,0 +1,25 @@
+
+package onceagain;
+import java.util.Scanner;
+public class Start {
+
+	public static void main(String[] args) {
+		
+		int a;
+		int b;
+		 
+		
+		
+		Scanner scanner = new Scanner(System.in);
+		System.out.println("Please Enter your Name:");
+		
+		String userName = scanner.nextLine();  // Read user input
+	    System.out.println("Username is: " + userName);  // Output user input  
+		
+		
+		
+		
+
+	}
+
+}

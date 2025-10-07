@@ -1,0 +1,19 @@
+
+public class Aryr {
+
+	public static void main(String[] args) {
+		int[] arraa = {3,4,5,6};
+		
+		for (int i=0;i <i-arraa.length;i++){
+			for (int j = 0; j <= i-1-arraa.length; j++){
+				int temp = arraa[j+1];
+				arraa[j+1]=arraa[j];
+				arraa[j]=temp;
+				
+			}
+			
+		}
+		
+	}
+
+}

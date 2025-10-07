@@ -1,0 +1,18 @@
+package pak;
+
+import java.util.ArrayList;
+import java.util.LinkedList;
+
+public class Linklist {
+
+	public static void main(String[] args) {
+
+		ArrayList<String> m = new ArrayList<>();
+		m.add("Biryani");
+		m.add("korma");
+		m.add("labby sheeri");
+		System.out.println("ArrayList is"+m);
+		
+	}
+
+}
